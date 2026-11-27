@@ -1,0 +1,9 @@
+.terraform/
+*.tfstate*
+*.tfplan
+*.auto.tfvars.json
+kubeconfig*
+rendered/
+review-plan.*
+review-fingerprint.json
+permission-simulation.json

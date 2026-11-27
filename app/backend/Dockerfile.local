@@ -1,0 +1,16 @@
+FROM node:22-alpine AS runtime
+WORKDIR /app
+COPY package.json package-lock.json ./
+RUN npm ci --omit=dev --no-audit --no-fund
+COPY index.js db.js ./
+COPY models ./models
+COPY routes ./routes
+
+# Keep the local runtime independent of previously damaged base snapshots.
+FROM scratch
+COPY --from=runtime / /
+ENV PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin NODE_ENV=production PORT=8080
+WORKDIR /app
+USER node
+EXPOSE 8080
+ENTRYPOINT ["node", "index.js"]

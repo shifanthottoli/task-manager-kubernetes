@@ -1,0 +1,1 @@
+PASS: frontend health, React HTML/JS/CSS assets, API create/read/update/delete through Nginx, existing tasks unchanged.

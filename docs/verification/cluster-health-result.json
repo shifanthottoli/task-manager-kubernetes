@@ -1,0 +1,59 @@
+{
+  "maxMilliseconds": 288.0,
+  "unexpectedRestarts": 0,
+  "results": [
+    {
+      "sample": 1,
+      "success": true,
+      "milliseconds": 288
+    },
+    {
+      "sample": 2,
+      "success": true,
+      "milliseconds": 161
+    },
+    {
+      "sample": 3,
+      "success": true,
+      "milliseconds": 154
+    },
+    {
+      "sample": 4,
+      "success": true,
+      "milliseconds": 144
+    },
+    {
+      "sample": 5,
+      "success": true,
+      "milliseconds": 154
+    },
+    {
+      "sample": 6,
+      "success": true,
+      "milliseconds": 147
+    },
+    {
+      "sample": 7,
+      "success": true,
+      "milliseconds": 151
+    },
+    {
+      "sample": 8,
+      "success": true,
+      "milliseconds": 163
+    },
+    {
+      "sample": 9,
+      "success": true,
+      "milliseconds": 138
+    },
+    {
+      "sample": 10,
+      "success": true,
+      "milliseconds": 288
+    }
+  ],
+  "passed": true,
+  "applicationReady": true,
+  "samples": 10
+}

@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "browser": "158.0.8127.88",
+  "base": "http://127.0.0.1:3000",
+  "checks": [
+    "render",
+    "UI create",
+    "UI read",
+    "UI update",
+    "reload persistence",
+    "UI delete",
+    "original data preserved",
+    "no page errors"
+  ],
+  "existingTasks": 1
+}

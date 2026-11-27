@@ -1,0 +1,19 @@
+{
+  "baselineDaily": 3.66,
+  "resourcesToAdd": 29,
+  "baselineMonthly730Hours": 111.27,
+  "workerHourly": 0.0448,
+  "currency": "USD",
+  "eksHourly": 0.1,
+  "gp3Monthly": 1.9152,
+  "region": "ap-south-2",
+  "publicIpv4Hourly": 0.005,
+  "gp3GB": 21,
+  "exclusions": [
+    "tax",
+    "data transfer",
+    "ECR storage",
+    "CPU surplus credits",
+    "temporary upgrade capacity"
+  ]
+}

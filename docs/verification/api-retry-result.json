@@ -1,0 +1,8 @@
+{
+  "liveness": 200,
+  "recoveredReadiness": 200,
+  "unavailableDatabaseReadiness": 503,
+  "initialRetryObserved": true,
+  "restarts": 0,
+  "passed": true
+}

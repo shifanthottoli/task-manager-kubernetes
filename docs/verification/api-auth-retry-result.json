@@ -1,0 +1,9 @@
+{
+  "authenticatedDatabase": true,
+  "unavailableDatabaseReadiness": 503,
+  "passed": true,
+  "recoveredReadiness": 200,
+  "initialRetryObserved": true,
+  "liveness": 200,
+  "restarts": 0
+}

@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "claim": "storage-check-953f7697",
+  "size": "16Mi",
+  "retained": true,
+  "checks": [
+    "dynamic provision",
+    "write",
+    "read from second pod",
+    "original MongoDB PVC preserved"
+  ]
+}
